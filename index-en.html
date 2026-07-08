@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>About Me - Rianto Bagus Setiawan</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="style.css"> 
+    </head>
+
+    <body>
+        <header class="site-header" id="siteHeader">
+            <div class="header-inner">
+                <a href="#home" class="brand">Rian<span class=brand-dot">.</span></a>
+
+            <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+
+                <nav class="main-nav" id="mainNav">
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+
+                        <li class="has-dropdown">
+                            <a href="#activity">Activity <svg class="chev" width="10" height="6" viewBox="0 0 10 6"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></a>
+                                <ul class="dropdown">
+                                <li><a href="#activity">All Activity</a></li>
+                                <li><a href="#activity-hobi">Hobby</a></li>
+                                <li><a href="#activity-harian">Daily Activity</a></li>
+                                <li><a href="#activity-organsisasi">Organization</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="has-dropdown">
+                            <a href="#portfolio">Portfolio <svg class="chev" width="10" height="6" viewBox="0 0 10 6"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></a>
+                            <ul class="dropdown">
+                                <li><a href="#portofolio">All Portfolio</a></li>
+                                <li><a href="#portofolio-web">Web Project</a></li>
+                                <li><a href="#portofolio-CI">Code Igniter</a></li>
+                            <li><a href="#portofolio-Textbot">TextBot AI</a></li>
+                            </ul>
+                        </li>
+
+                        <li><a href="#contact">Contact</a></li>
+                        <li class="has-dropdown">
+                            <a href="#">EN <svg class="chev" width="10" height="6" viewBox="0 0 10 6"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></a>
+                            <ul class="dropdown">
+                                <li><a href="index.html">Indonesia</a></li>
+                                <li><a href="index-en.html">English</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <section class="hero" id="home">
+            <div class="hero-tinner">
+                <p class="eyebrow">ABOUT ME - 2026</p>
+                <h1>Hi, I'm <span>Rian.</span><br>This is my space to share</h1>
+                <p class="hero-desc">A student who loves learning new things, working on small projects, and sharing stories through this portfolio. Let's get to know each other.</p>
+                <div class="hero-action">
+                    <a href="#about" class="btn btn-ghost">Contact Me</a>
+                </div>
+            </div>
+            <div class="hero-card" aria-hidden="true">
+                <div class="id-card">
+                    <p class="id-label">PERSONAL ID</p>
+                    <div class="id-photo"></div>
+                    <p class="id-name">Rian</p>
+                    <p class="id-role">Student - Creator</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="about">
+            <p class="eyebrow">01 - ABOUT</p>
+            <h2>About Me</h2>
+            <div class="about-text">
+                <p class="about-text">
+                    Hello, my name is Rianto Bagus Setiawan. I was born in Tenggarong, Kutai Kartanegara, East Kalimantan, Indonesia.
+                    I am a student at SMK Negeri 1 Tenggarong, majoring in Software Engineering. My motivation for studying
+                    in this field is to succeed in the IT industry and become a highly sought-after professional in the future.
+                </p>
+                <ul class="about-facts">
+                    <li><span>Location</span>Your City</li>
+                    <li><span>Software Engineering</span>SMK Negeri 1 Tenggarong</li>
+                    <li><span>Focus</span>Programming</li>
+                    <li><span>Email</span>yann33576@gmail.com</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="section section-alt" id="activity">
+            <p class="eyebrow">02 - ACTIVITY</p>
+            <h2>Hobbies &amp; Activities</h2>
+            <div class="card-grid">
+                <article class="card" id="activity-hoby">
+                    <p class="card-tag">Hobby</p>
+                    <h3>Gaming</h3>
+                    <p>If I don't have anything going on, I usually play games while listening to music with my friends.</p>
+                </article>
+                <article class="card" id="activity-harian">
+                    <p class="card-tag">Daily Activity</p>
+                    <h3>My Routine</h3>
+                    <p>My daily routine consists of waking up early, tidying myself and my room, performing acts of worship, and going to my field internship.</p>
+                </article>
+                <article class="card" id="activity-organisasi">
+                    <p class="card-tag">favorite things</p>
+                    <h3>favorite Things</h3>
+                    <p>YMy favorite thing is being in a calm atmosphere and even better if I'm somewhere with friends.</p>
+                </article>
+            </div>
+        </section>
+
+        <secton class="section" id="portofolio">
+            <p class="eyebrow">03 - PORTFOLIO</p>
+            <h2>Work &amp; Projects</h2>
+            <div class="card-grid">
+                <article class="card" id="portofolio-web">
+                    <p class="card-tag">Web Project</p>
+                    <h3>Web Portfolio</h3>
+                    <p>This is a project to create a website by following the provided example, and this is the result.</p>
+                </article>
+                <article class="card" id="portofolio-codeigniter">
+                    <p class="card-tag">Code Igniter</p>
+                    <h3>Code Igniter</h3>
+                    <p>CodeIgniter is an open-source PHP framework; I have built several projects using it, one of which is a CRUD project.</p>
+                </article>
+                <article class="card" id="portofolio-textbot">
+                    <p class="card-tag">Textbot AI</p>
+                    <h3>Textbot AI</h3>
+                    <p>Textbot AI is the project I am most proud of; even though I had help from AI to build it and it is limited to interview practice, I take great pride in this project.</p>
+                </article>
+            </div>
+        </secton>
+
+        <section class="section section-alt" id="contact">
+            <p class="eyebrow">04 - CONTACT</p>
+            <h2>Contact Me</h2>
+            <div class="contact-grid">
+                <form class="contact-form">
+                    <label>Name<input type="text" placeholder="Your name" required></label>
+                    <label>Email<input type="email" placeholder="your@email.com" required></label>
+                    <label>Message<texarea rows="4" placeholder="Write your message..." required></texarea></label>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+                <div class="contact-info">
+                    <p><span>Email</span>yann33576@gmail.com</p>
+                    <p><span>Phone</span>+62 895-2080-5216</p>
+                    <p><span>Tenggarong</span>Kutai Kartanegara, Indonesia</p>
+                </div>
+            </div>
+        </section>
+
+        <footer class="site-footer">
+            <div class="footer-inner">
+                <div class="footer-col">
+                    <a href="#home" class="brand">Rian<span class="brand-dot">.</span></a>
+
+                    <p>Kutai Kartanegara, Indonesia</p>
+                    <p>+62 895-2080-5216</p>
+                    <p>yann33576@gmail.com</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Useful Links</h4> 
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#activity">Activity</a></li>
+                        <li><a href="#portofolio">Portfolio</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Portfolio</h4>
+                    <ui>
+                        <li><a href="#portofolio-web">Web Project</a></li>
+                        <li><a href="#portofolio-codeigniter">Code Igniter</a></li>
+                        <li><a href="#portofolio-textbot">Textbot AI</a></li>
+                    </ui>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Follow Us</h4>
+                    <ul class="social-links">
+                        <li><a href="#"></a>Instagram</li>
+                        <li><a href="#"></a>TikTok</li>
+                        <li><a href="#"></a>Github</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; <span id="year"></span> Rian, Made as a personal web assignment.</p>
+            </div>
+        </footer>
+
+        <script src="script.js"></script>
+    </body>
+</html>
